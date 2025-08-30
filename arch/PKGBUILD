@@ -3,7 +3,7 @@
 
 _pkgbase=rcraid
 pkgname=rcraid-dkms
-pkgver=17.2.1
+pkgver=17.3.0
 pkgrel=2
 pkgdesc="AMD AM4 socket X370/X470 chipset motherbroad NVMe/SATA RAID driver (DKMS)"
 arch=('i686' 'x86_64')
